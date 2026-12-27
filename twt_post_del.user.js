@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         twt_post_del
 // @namespace    twt_post_del
-// @version      0.10.2
+// @version      1.0.0
 // @description  Bulk-delete your own X/Twitter posts by date range and type (from posts loaded in the page, or the official archive's tweets.js)
 // @description:zh-CN  按日期范围和类型批量删除自己的 X/Twitter 历史帖子（数据来自页面加载的内容，或官方存档 tweets.js）
 // @description:ja  日付範囲と種類を指定して自分の X/Twitter のポストを一括削除（ページに読み込まれたデータ、または公式アーカイブの tweets.js を使用）
